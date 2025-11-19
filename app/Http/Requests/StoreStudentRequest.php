@@ -19,7 +19,7 @@ class StoreStudentRequest extends FormRequest
         return [
             'name'  => 'required|string|max:255',
             'email' => 'required|email|unique:students,email',
-            'age'   => 'required|integer|min:0|max:150',
+            'age'   => 'required|integer|min:0|max:100',
         ];
     }
 }

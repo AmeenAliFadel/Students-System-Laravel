@@ -22,7 +22,7 @@ class UpdateStudentRequest extends FormRequest
         return [
             'name'  => 'required|string|max:255',
             'email' => ['required','email', Rule::unique('students','email')->ignore($studentId)],
-            'age'   => 'required|integer|min:0|max:150',
+            'age'   => 'required|integer|min:0|max:100',
         ];
     }
 }
